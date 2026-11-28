@@ -1,0 +1,5 @@
+name: "score_to_midi"
+title: "Turn a score image into a MIDI file"
+description: "Convert photos or scans of piano sheet music into a verified MIDI file using Audiveris OMR plus music21 repair and verification."
+category: "Work and knowledge"
+include_in_prompt: true
